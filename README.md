@@ -2,6 +2,21 @@
     <img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=gradient&text=Hi%20there%20👋,%20I'm%20Rajat%20🐼&fontSize=50&animation=fadeIn" alt="Hi there, I'm Rajat" />
 </p>
 
+<p align="center">
+    <a href="https://github.com/rajatgits?tab=repositories">
+        <img src="https://img.shields.io/badge/Projects-1BADF8?style=for-the-badge&logo=github&logoColor=white" alt="Explore my projects" />
+    </a>
+    <a href="https://www.linkedin.com/in/rajatlnkdins/">
+        <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="https://leetcode.com/rajatcodes/">
+        <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+    </a>
+    <a href="mailto:rajatrajemails@gmail.com">
+        <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+</p>
+
 <h1 align="center">
     <img src="https://readme-typing-svg.demolab.com?font=Rye&size=28&pause=1000&color=36BEF9&center=true&vCenter=true&width=500&height=60&lines=Welcome+to+my+GitHub+Profile!;I'm+a+Software+Engineer...%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB" alt="Welcome to my GitHub profile — I'm a Software Engineer" />
 </h1>
